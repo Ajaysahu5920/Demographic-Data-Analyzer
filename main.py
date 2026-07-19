@@ -1,0 +1,7 @@
+from demographic_data_analyzer import calculate_demographic_data
+
+print(calculate_demographic_data())
+
+from demographic_data_analyzer import calculate_demographic_data
+
+calculate_demographic_data(print_data=True)
